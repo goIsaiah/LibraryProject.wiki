@@ -50,3 +50,7 @@ This will launch the application and combine all of our classes and UI's to work
 ### JUnitTests.java
 
 This is our Junit file to test all of our classes and methods.
+
+## Planning Documents
+
+Placeholder
