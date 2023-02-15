@@ -1,3 +1,7 @@
+## Planning Documents
+
+Placeholder
+
 Inside our src folder, we have the following:
 
 ## Databases (package):
@@ -51,6 +55,3 @@ This will launch the application and combine all of our classes and UI's to work
 
 This is our Junit file to test all of our classes and methods.
 
-## Planning Documents
-
-Placeholder
