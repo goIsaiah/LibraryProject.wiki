@@ -2,8 +2,6 @@
 
 Placeholder
 
-Inside our src folder, we have the following:
-
 ## Databases (package):
 * 
 ## Domain Objects (package)
