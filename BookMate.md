@@ -1,8 +1,9 @@
 ## Planning Documents
-
 To access planning document folder click [here](https://github.com/goIsaiah/LibraryProject/tree/master/Planning%20Documents).
 
-#                                                               Iteration 1 
+***
+
+# Iteration 1
 
 ## Architecture Sketch
 
@@ -20,7 +21,7 @@ This class contains a database of all of the users in our library system.
 
 This class contains a public static void main and ensures that the User class is working as expected.
 
- 
+ ***
 ## Domain Objects (package)
 ### Book.java
 
@@ -64,7 +65,7 @@ This class is for future implementation of the citation machine that will be par
 
 ### GoogleJSON.java
 
-Placeholder
+***
 
 ## Main (package)
 ### Main.java
