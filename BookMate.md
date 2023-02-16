@@ -2,6 +2,10 @@
 
 To access planning document folder click [here](https://github.com/goIsaiah/LibraryProject/tree/master/Planning%20Documents).
 
+#Iteration 1
+
+## Architecture Sketch
+
 ## Databases (package):
 
 ### bookmain.java
