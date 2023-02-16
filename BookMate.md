@@ -1,9 +1,22 @@
 ## Planning Documents
 
-Placeholder
+To access planning document folder click [here](https://github.com/goIsaiah/LibraryProject/tree/master/Planning%20Documents).
 
 ## Databases (package):
-* 
+
+### bookmain.java
+
+This class contains a public static void main and just ensures that the Book class is working as expected.
+
+### UserDatabase.java
+
+This class contains a database of all of the users in our library system.
+
+### UserMain.java 
+
+This class contains a public static void main and ensures that the User class is working as expected.
+
+ 
 ## Domain Objects (package)
 ### Book.java
 
@@ -34,6 +47,13 @@ This class extends the Template.java class and enables the user to create their 
 This class extends the JFrame class, which is the container that we are using. This class serves as a template for all the other elements in the GUI package.
 
 ## Logic (package)
+### AlreadyAFriendException.java
+
+This class is quite simple and it contains the signature for an exception that is thrown if the user tries to friend a user that they already follow.
+
+### Authentication.java
+
+This class determines whether or not the user has a correct username and password, and therefore is verifying whether or not the user can access their account.
 ### Citation.java
 
 This class is for future implementation of the citation machine that will be part of the application. It first grabs the JSONArray of authors from the Google API. Then it accounts for the amount of authors, as it changes how the citation will be formed. Once the cases are accounted for it grabs the rest of the relevant information for the citation and then combines it in the format of APA and returns the string. 
@@ -51,5 +71,5 @@ This will launch the application and combine all of our classes and UI's to work
 ## Tests (package) 
 ### JUnitTests.java
 
-This is our Junit file to test all of our classes and methods.
+This is our Junit file to test all of our classes and methods within those classes. Currently, it tests the functionality of our Book and User classes, in addition to our Google JSON API.
 
