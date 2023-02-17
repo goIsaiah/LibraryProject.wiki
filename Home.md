@@ -87,6 +87,7 @@ This class determines whether or not the user has a correct username and passwor
 This class is for future implementation of the citation machine that will be part of the application. It first grabs the JSONArray of authors from the Google API. Then it accounts for the amount of authors, as it changes how the citation will be formed. Once the cases are accounted for it grabs the rest of the relevant information for the citation and then combines it in the format of APA and returns the string. 
 
 ### GoogleJSON.java
+This class is for future implementation of the Google API into BookMate allowing for a wider selection of books and better search functionality.
 
 ***
 
