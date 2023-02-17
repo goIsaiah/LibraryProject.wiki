@@ -4,7 +4,7 @@ To access planning document folder click [here](https://github.com/goIsaiah/Libr
 To access the planning document for iteration 1, click [here](https://docs.google.com/document/d/1ugaHVDvSedYRwpCfkGmbZPcSzIySG3kk-meDSmvFmD4/edit?usp=sharing).
 ***
 
-# Pages Links
+## Pages Links
 * [Bugs To Fix](https://github.com/goIsaiah/LibraryProject/wiki/Known-Issues)
 ***
 
@@ -14,9 +14,11 @@ To access the planning document for iteration 1, click [here](https://docs.googl
 [Sketch](https://drive.google.com/file/d/1uqfHhSfMRkHezxLL5jQIoiWwPb3bf-Bw/view?usp=share_link)
 [Sketch-other-link](https://github.com/goIsaiah/LibraryProject/blob/master/Planning%20Documents/Flowchart.drawio.png)
 
-In this iteration, the team was able to implement the search books and registration functionality which is one of the high priority _user story_. In addition, several graphical interfaces were implemented such as 
-* **Profile.java** 
+In this iteration, the team was able to implement the a couple of high priority _user stories_ search books and registration functionality. In addition, several graphical interfaces were implemented such as 
+* **LibraryUI**   - main GUI class that connects the other pages. 
+* **Profile.java**  
 * **MainPage.java** 
+* **SearchPage.java** 
 * **RegisterFrame.java**.
 
 Some of the user stories are not implemented in this iteration such as the ability to add friends, get personalized recommendations and etc
