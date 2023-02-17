@@ -5,7 +5,7 @@ To access planning document folder click [here](https://github.com/goIsaiah/Libr
 # Iteration 1
 
 ## Architecture Sketch
-![Link](https://drive.google.com/file/d/1uqfHhSfMRkHezxLL5jQIoiWwPb3bf-Bw/view?usp=share_link)
+[Sketch](https://drive.google.com/file/d/1uqfHhSfMRkHezxLL5jQIoiWwPb3bf-Bw/view?usp=share_link)
 
 
 
