@@ -5,7 +5,7 @@ To access the planning document for iteration 1, click [here](https://docs.googl
 ***
 
 # Pages Links
-* [Known Issues](https://github.com/goIsaiah/LibraryProject/wiki/Known-Issues)
+* [Bugs To Fix](https://github.com/goIsaiah/LibraryProject/wiki/Known-Issues)
 ***
 
 # Iteration 1
