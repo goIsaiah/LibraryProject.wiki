@@ -22,12 +22,13 @@ In this iteration, the team was able to implement the a couple of high priority 
 * **RegisterFrame.java**.
 
 Some of the user stories are not implemented in this iteration such as the ability to add friends, get personalized recommendations and etc
-because of issues with the GUI and database.
+because of issues with the GUI and database. In the next iteration, the team plans to implement a citation machine, fully functional log-in system, social media features and integrating the Google APi with search functionality. 
 
 
 
 
 
+***
 
 ## Databases (package):
 
