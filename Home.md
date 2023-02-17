@@ -4,6 +4,9 @@ To access planning document folder click [here](https://github.com/goIsaiah/Libr
 To access the planning document for iteration 1, click [here](https://docs.google.com/document/d/1ugaHVDvSedYRwpCfkGmbZPcSzIySG3kk-meDSmvFmD4/edit?usp=sharing).
 ***
 
+# Pages Links
+* [Known Issues](https://github.com/goIsaiah/LibraryProject/wiki/Known-Issues)
+***
 
 # Iteration 1
 
