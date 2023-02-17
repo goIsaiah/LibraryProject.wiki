@@ -9,6 +9,13 @@ To access planning document folder click [here](https://github.com/goIsaiah/Libr
 [Sketch](https://drive.google.com/file/d/1uqfHhSfMRkHezxLL5jQIoiWwPb3bf-Bw/view?usp=share_link)
 [Sketch-other-link](https://github.com/goIsaiah/LibraryProject/blob/master/Planning%20Documents/Flowchart.drawio.png)
 
+In this iteration, the team was able to implement the search books functionality which is one of the high priority _user story_. In addition, several graphical interfaces were implemented such as 
+* **Profile.java** 
+* **MainPage.java** 
+* **RegisterFrame.java**.
+
+Some of the user stories are not implemented in this iteration such as the ability to add friends, get personalized recommendations and etc
+because of issues with the GUI and database.  
 
 
 
@@ -47,7 +54,7 @@ This class extends the Template.java class, and this defines the template being 
 
 ### Profile.java
 
-This class also extends the Template.java class. This class creates the profile page that contains a profile picture, the user's basic info, as well as the number of books read and the number of followers they have.
+This class creates the profile page that contains a profile picture, the user's basic info, as well as the number of books read and the number of followers they have.
 
 ### RegisterFrame.java
 
