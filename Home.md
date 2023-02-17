@@ -6,7 +6,7 @@ To access planning document folder click [here](https://github.com/goIsaiah/Libr
 
 ## Architecture Sketch
 [Sketch](https://drive.google.com/file/d/1uqfHhSfMRkHezxLL5jQIoiWwPb3bf-Bw/view?usp=share_link)
-
+[Sketch-other-link](https://github.com/goIsaiah/LibraryProject/blob/master/Planning%20Documents/Flowchart.drawio.png)
 
 
 ## Databases (package):
