@@ -1,0 +1,2 @@
+* If the scale of the device is too high, the sidebar buttons on the bottom left won't appear.  If the resolution of your device is 1920 x 1080, make sure the scale is set to 100% or lower.
+* New profile for the user does not show up when a new account is created.  The information however is added to the database.
