@@ -11,13 +11,15 @@ To access the planning document for iteration 1, click [here](https://docs.googl
 [Sketch](https://drive.google.com/file/d/1uqfHhSfMRkHezxLL5jQIoiWwPb3bf-Bw/view?usp=share_link)
 [Sketch-other-link](https://github.com/goIsaiah/LibraryProject/blob/master/Planning%20Documents/Flowchart.drawio.png)
 
-In this iteration, the team was able to implement the search books functionality which is one of the high priority _user story_. In addition, several graphical interfaces were implemented such as 
+In this iteration, the team was able to implement the search books and registration functionality which is one of the high priority _user story_. In addition, several graphical interfaces were implemented such as 
 * **Profile.java** 
 * **MainPage.java** 
 * **RegisterFrame.java**.
 
 Some of the user stories are not implemented in this iteration such as the ability to add friends, get personalized recommendations and etc
-because of issues with the GUI and database.  
+because of issues with the GUI and database.
+
+
 
 
 
@@ -92,5 +94,6 @@ This will launch the application and combine all of our classes and UI's to work
 ### JUnitTests.java
 
 This is our Junit file to test all of our classes and methods within those classes. Currently, it tests the functionality of our Book and User classes, in addition to our Google JSON API.
+
 
 
