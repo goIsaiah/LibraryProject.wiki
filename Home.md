@@ -14,6 +14,7 @@ To access the Architecture Sketch click
 
 ## Pages Links
 * [Iteration 1](https://github.com/goIsaiah/LibraryProject/wiki/Iteration-1)
+*[Iteration 2](https://github.com/goIsaiah/LibraryProject/wiki/Iteration-2)
 * [Bugs To Fix](https://github.com/goIsaiah/LibraryProject/wiki/Bugs-To-Fix)
 ***
 
