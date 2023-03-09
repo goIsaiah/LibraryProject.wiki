@@ -1,0 +1,1 @@
+ In this iteration the project implements integration with mysql database in which information regarding user and book data is stored. 
