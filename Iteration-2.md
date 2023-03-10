@@ -5,6 +5,7 @@
 - Search for books 
 - Forum 
 - Accounts
+- Ratings and Reviews
 
 ## Detailed Stories 
 - Add Comments to Books \
@@ -42,11 +43,16 @@ This class is the main class container for all the GUI. The classes connected as
 
 ![Forum](https://user-images.githubusercontent.com/29023871/224362053-8cfdbd8c-87e8-40cf-ba37-aacb573e0bcd.png)
 
+# Rating.java
+This class defines the attributes for a Rating. It accepts a User, and a Book object, so we can keep track of which user is rating which book.
 
+# Review.java
+This class defines the attributes for a Review, and is closely related to the Rating class. It also accepts a User and a Book object as a parameter, as well a String message where the user can type in their review. 
 
+# RatingTest.java
+This class tests the Rating.java class, and links it to the MySQL Database. As of right now, we have arbitrarily set the rating, however we plan for the next iteration to prompt the user to enter their own rating. Since this tests the mySQL Database as well, it is also an integration test.
 
-
-
-
+# ReviewTest.java
+This class tests the Review.java class and also links it to the MySQL Database. Similar to the RatingTests class, we have also arbitrarily set a message, however in the next iteration the user will be able to enter their own message. This test class also tests the mySQL Database.
 
 
