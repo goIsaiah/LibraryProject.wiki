@@ -25,7 +25,7 @@ Actual 5 days
 - Citation were not added in this iteration. 
 - Recommendations are not added as it requires more from the database. 
 
-#LibraryUI
+# LibraryUI
 This class is the main class container for all the GUI. The classes connected as of this iteration are as follows;
 * Profile - Displays profile info
 * RegisterFrame - Log in and Register 
